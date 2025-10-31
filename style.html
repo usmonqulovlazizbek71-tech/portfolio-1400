@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.html">
+</head>
+<body>
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To‘liq Ekran Video Fon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* 🔹 Video to‘liq ekranni egallaydi */
+    .bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1; /* orqaga tushadi */
+      filter: brightness(0.7); /* biroz qoraytirish */
+    }
+
+    /* 🔹 Matn joyi */
+    .content {
+      position: relative;
+      z-index: 10;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+
+  <!-- 🎬 Orqa video -->
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="./img/video/tabiat.mp4" type="video/mp4" />
+    Sizning brauzeringiz videoni qo‘llamaydi.
+  </video>
+
+  <div class="content">
+    <h1 class="text-5xl font-bold mb-4 text-yellow-300">Portfolio Loyiham</h1>
+    <p class="text-lg opacity-90"></p>
+    <BR></BR>
+    <a href="./index.html" class="inline-flex items-center gap-3 px-5 py-3 rounded-full
+        
+        bg-zinc-100 text-slate-800 font-bold hover:bg-cyan-400 hover:shadow-[0_0_15px_#22d3ee] transition">BOSH SAHIFA</a>
+  </div>
+
+   
+</body>
+</html>

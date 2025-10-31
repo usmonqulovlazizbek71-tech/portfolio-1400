@@ -1,0 +1,363 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personal Portfolio — Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./style.html">
+  <style>
+    .bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      /* orqaga tushadi */
+      filter: brightness(0.7);
+      /* biroz qoraytirish */
+    }
+
+
+    .content {
+      position: relative;
+      z-index: 10;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body class="flex items-center justify-center min-h-screen">
+
+
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="./img/video/shu 1111.mp4" type="video/mp4" />
+    Sizning brauzeringiz videoni qo‘llamaydi.
+  </video>
+
+
+  <div class="content">
+    <h1 class="text-5xl font-bold mb-4 text-yellow-300"></h1>
+    <p class="text-lg opacity-90"></p>
+    <BR></BR>
+
+    <style>
+      .neon-ring {
+        position: relative;
+        display: inline-block;
+        border-radius: 9999px;
+        padding: 6px;
+
+
+
+      }
+
+      .neon-ring::before,
+      .neon-ring::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: 9999px;
+        z-index: -2;
+        filter: blur(18px);
+        opacity: 0.9;
+      }
+
+      .neon-ring::before {
+        background: radial-gradient(circle at 30% 30%, rgba(255, 4, 0, 0.14), transparent 20%), radial-gradient(circle at 70% 70%, rgba(255, 0, 255, .12), transparent 20%);
+        transform: scale(1.12);
+
+      }
+
+      .neon-ring::after {
+        background: conic-gradient(from 180deg at 50% 50%, rgba(0, 255, 255, .06), rgba(0, 128, 255, .05), rgba(255, 0, 255, .06));
+        transform: scale(1.06);
+        filter: blur(10px);
+
+      }
+
+      .play-btn {
+        width: 88px;
+        height: 88px;
+        border-radius: 9999px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #0ef(0, 0, 0, 0.45);
+        backdrop-filter: blur(4px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+        transition: transform .18s ease, box-shadow .18s ease;
+
+      }
+
+      .play-btn:hover {
+        transform: scale(1.06);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+      }
+
+      .play-triangle {
+        width: 0;
+        height: 0;
+        border-left: 18px solid white;
+        border-top: 12px solid transparent;
+        border-bottom: 12px solid transparent;
+        margin-left: 6px;
+        filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.6));
+      }
+
+      .container-wide {
+        max-width: 1200px;
+      }
+    </style>
+    </head>
+
+    <body class="bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 text-slate-100 min-h-screen">
+      <header class="sticky top-0 z-50 bg-slate-900/60 backdrop-blur-sm border-b border-slate-800">
+        <div class="container-wide mx-auto px-6 py-4 flex items-center justify-between">
+          <a href="#" class="text-xl font-bold tracking-wide">My<span class="text-cyan-400">Portfolio</span>.</a>
+          <nav class="hidden md:flex gap-6 items-center text-sm">
+            <a href="#home"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">Home</a>
+            <a href="#about"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-red-700 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">About</a>
+            <a href="#services"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-yellow-300 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">Services</a>
+            <a href="#projects"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-green-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">Projects</a>
+            <a href="#contact"
+              class="px-3 py-2 rounded-md bg-cyan-500/10 border border-cyan-600 text-cyan-300 hover:bg-blue-700 hover:text-slate-900 transition">Contact</a>
+          </nav>
+          <div class="md:hidden">
+            <button aria-label="open menu" class="p-2 rounded-md bg-slate-800/40">☰</button>
+          </div>
+        </div>
+      </header>
+      <section id="home"
+        class="container-wide mx-auto px-6 py-16 flex flex-col-reverse lg:flex-row items-center gap-12">
+        <div class="w-full lg:w-1/2">
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+            Hi, I'm <span class="text-cyan-400">Trump</span><br />
+            <span class="text-2xl font-semibold text-slate-300">And I'm a President of the United States. ✅ / Full Stack
+              Developer</span>
+          </h1>
+          <p class="mt-6 text-slate-300/80 max-w-xl">🏢 Biznes faoliyati
+
+            Trump ko‘chmas mulk (real estate) sohasida boylik orttirgan.
+
+            Uning kompaniyasi — Trump Organization, mehmonxonalar, kazino, ofis binolari va golf maydonlariga egalik
+            qiladi..</p>
+          <div class="mt-8 flex items-center gap-4">
+            <a href="#projects" class="inline-flex items-center gap-3 px-5 py-3 rounded-full
+        
+        bg-zinc-100 text-slate-800 font-bold hover:bg-cyan-400 hover:shadow-[0_0_15px_#22d3ee] transition">View
+              Projects →</a>
+            <a href="#contact"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full border border-slate-700 text-slate-200 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transition">Hire
+              me</a>
+
+
+          </div>
+          <div class="mt-6 flex gap-3 text-slate-400">
+            <a href="./style.html"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full border border-slate-700 text-slate-200 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">TELEGRAM</a>
+            <a href="#"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full border border-slate-700 text-slate-200 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">INSTAGRAM
+            </a>
+            <a href="#"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full border border-slate-700 text-slate-200 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">
+              YouTube</a>
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+          <div class="relative">
+            <div class="neon-ring p-2 rounded-full">
+              <div
+                class="rounded-full overflow-hidden w-56 h-56 sm:w-72 sm:h-72 bg-slate-700/30 border border-slate-800">
+                <img src="./img/tramp.png" alt="profile" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <button class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 play-btn"
+              aria-label="play video">
+              <span class="play-triangle"></span>
+            </button>
+          </div>
+        </div>
+
+      </section>
+      <section id="about" class="container-wide mx-auto px-6 py-20">
+        <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="text-3xl font-bold">Saudiya <span class="text-cyan-400"> Arabistoni</span></h2>
+            <p class="mt-4 text-slate-300/85">Salmon bin Abdulaziz Al Saud — qisqacha ma’lumot
+
+              To‘liq ism: Salmon ibn Abdulaziz Al Saud
+
+              Tug‘ilgan sana: 1935-yil 31-dekabr
+
+              Tug‘ilgan joy: Riyod, Saudiya Arabistoni
+
+              Unvoni: Saudiya Arabistoni qiroli va Haromayn ash-Sharifayn (Makki va Madina)ning qo‘riqchisi.</p>
+            <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 text-slate-300/80">
+              <li
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-yellow-300 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">
+                ✅ Donald John Trump</li>
+              <li
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-yellow-300 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">
+                ✅ Salmon bin Abdulaziz Al Saud</li>
+              <li
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-yellow-300 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">
+                ✅ Vladimir Vladimirovich Putin</li>
+              <li
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-slate-200 hover:bg-yellow-300 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transitio">
+                ✅ Shavkat Miromonovich Mirziyoyev</li>
+            </ul>
+            <div class="mt-6">
+              <a href="#projects"
+                class="inline-block px-5 py-3 rounded-full bg-slate-800/60 border border-slate-700 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transition">See
+                my work</a>
+            </div>
+          </div>
+          <div class="hidden lg:block">
+            <div class="neon-ring inline-block p-2 rounded-full">
+              <div class="rounded-full overflow-hidden w-44 h-44 bg-slate-700/30 border border-slate-800">
+                <img src="./img/arab p.png" alt="profile2" class="w-full h-full object-cover" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="container-wide mx-auto px-6 py-12">
+        <h3 class="text-2xl font-semibold">UMUMIY PRIZDENTLAR HAQIDA 🌍</h3>
+        <div class="mt-6 grid md:grid-cols-2 gap-6">
+          <article
+            class="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-cyan-500 hover:shadow-[0_0_15px_#22d3ee] transition">
+            <h4 class="font-bold">🏛️ Prezidentning asosiy vazifalari</h4>
+            <p class="mt-2 text-slate-300/80">Prezident odatda quyidagi ishlarga mas’ul bo‘ladi:
+
+              🇺🇳 Davlatni xalqaro maydonda ifodalaydi
+              — Masalan, boshqa davlatlar bilan uchrashadi, shartnomalar imzolaydi.
+
+              ⚖️ Konstitutsiyani himoya qiladi
+              — Davlat qonunlariga rioya etilishini ta’minlaydi..</p>
+            <div class="mt-4">
+              <a href="#" class="text-cyan-300 hover:text-cyan-400">View project →</a>
+            </div>
+
+          </article>
+          <article
+            class="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-cyan-500 hover:shadow-[0_0_15px_#22d3ee] transition">
+            <h4 class="font-bold">🧭 Prezidentlikning ma’nosi</h4>
+            <p class="mt-2 text-slate-300/80">Prezidentlik — bu:
+
+              “Xalq ishonchini oqlab, mamlakatni barqarorlik, tinchlik va taraqqiyot sari olib borish mas’uliyati.”.</p>
+            <div class="mt-4">
+              <a href="#" class="text-cyan-300 hover:text-cyan-400">Bosh sahifa →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="about" class="container-wide mx-auto px-6 py-20">
+        <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="text-3xl font-bold">Rossiya <span class="text-cyan-400">Federatsiyasi Prezidenti</span></h2>
+            <p class="mt-4 text-slate-300/85">Vladimir Vladimirovich Putin
+
+              Tug‘ilgan sana: 1952-yil 7-oktabr
+
+              Tug‘ilgan joy: Leningrad (hozirgi Sankt-Peterburg), Rossiya
+
+              Kasbi: Siyosatchi, sobiq maxfiy xizmat xodimi (KGB)
+
+              Partiyasi: “Yedinaya Rossiya” (Birlashtirilgan Rossiya) partiyasi.</p>
+
+            <div class="mt-6">
+              <a href="#projects"
+                class="inline-block px-5 py-3 rounded-full bg-slate-800/60 border border-slate-700 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_15px_#22d3ee] transition">See
+                my work</a>
+            </div>
+          </div>
+          <div class="hidden lg:block">
+            <div class="neon-ring inline-block p-2 rounded-full">
+              <div class="rounded-full overflow-hidden w-44 h-44 bg-slate-700/30 border border-slate-800">
+                <img src="./img/putin.png" alt="profile2" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            </article>
+            <article
+              class="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-cyan-500 hover:shadow-[0_0_15px_#22d3ee] transition">
+              <h4 class="font-bold">🏛️ Prezidentlik faoliyati</h4>
+              <p class="mt-2 text-slate-300/80">1999-yilda Bosh vazir bo‘lib tayinlandi.
+
+                2000-yil Boris Yeltsin iste’foga chiqqach, Rossiya Prezidenti bo‘ldi.
+
+                2008–2012 yillarda Dmitriy Medvedev prezident bo‘lgan paytda Putin Bosh vazir sifatida hokimiyatni
+                saqlab qolgan.
+
+                2012-yilda yana prezident bo‘ldi va hozirgacha bu lavozimni egallab turibdi..</p>
+              <div class="mt-4">
+                <a href="#" class="text-cyan-300 hover:text-cyan-400">View project →</a>
+              </div>
+            </article>
+      </section>
+      <section id="projects" class="container-wide mx-auto px-6 py-12">
+        <h3 class="text-2xl font-semibold">UZBEKISTON <span class="text-cyan-400">PRIZDENTI</span></h3>
+
+        <div class="relative">
+          <div class="neon-ring p-2 rounded-full">
+            <div class="rounded-full overflow-hidden w-70 h-55 sm:w-72 sm:h-72 bg-slate-700/30 border border-slate-800">
+              <img src="./img/uzbek.png" alt="profile" class="w-full h-full object-cover" />
+            </div>
+            <div class="mt-6 grid md:grid-cols-2 gap-6">
+              <article
+                class="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-cyan-500 hover:shadow-[0_0_15px_#22d3ee] transition">
+                <h4 class="font-bold">🌍 Asosiy siyosati</h4>
+                <p class="mt-2 text-slate-300/80">Shavkat Mirziyoyev boshqaruvi ostida O‘zbekiston:
+
+                  Ochiqlik va islohotlar yo‘lini tanladi.
+
+                  Qo‘shni davlatlar bilan munosabatlarni yaxshiladi (ayniqsa Qozog‘iston, Tojikiston, Qirg‘iziston
+                  bilan).
+
+                  Viza tizimini soddalashtirdi, chet elliklar uchun ochiqlik yaratdi.
+
+                  Iqtisodiy erkinlik, raqamli iqtisodiyot, va ta’lim tizimi islohotini yo‘lga qo‘ydi.
+
+                  “Yangi O‘zbekiston” g‘oyasini ilgari surdi..</p>
+                <div class="mt-4">
+                  <a href="#" class="text-cyan-300 hover:text-cyan-400">View project →</a>
+                </div>
+            </div>
+            <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+
+      </section>
+      <footer id="contact" class="mt-20 border-t border-slate-800/60">
+        <div class="container-wide mx-auto px-6 py-12 text-center">
+          <h4 class="text-xl font-semibold">Let's build something together</h4>
+
+
+          <p class="mt-3 text-slate-300/80">: <a href="" class="text-cyan-300 hover:text-cyan-400"></a></p>
+          <p class="mt-6 text-slate-500 text-sm">© 2025 Your Name. All rights reserved.</p>
+
+        </div>
+      </footer>
+      <script>
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+          a.addEventListener('click', e => {
+            const href = a.getAttribute('href');
+            if (href.length > 1) {
+              e.preventDefault();
+              document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+
+
+            }
+          })
+        })
+      </script>
+    </body>
+
+</html>
